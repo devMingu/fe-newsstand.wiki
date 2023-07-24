@@ -189,3 +189,13 @@ function setUnsubscribe(name) {
 ## 이전보다는 체계적으로 변한 것 같아서 다행이다
 ![스크린샷 2023-07-24 오후 9 52 57](https://github.com/devMingu/fe-newsstand/assets/96288558/d8997de9-94da-40b5-bde1-0ad6b513f6f3)
 
+## 아 맞다 참고로 옵셔널체이닝 연산자를 이용해서 객체에 참조하는 값이 없을때 발생하는 에러를 조심하자.
+아래 코드는 subList를 참조하지 못하는 경우를 고려해서 옵셔널 체이닝 연산자(?.)를 도입했다.
+```javascript
+// 구독중인지 확인
+export function isSubscribe(name) {
+  // 참조하는 값이 없을수도 있어서 옵셔널체이닝 연산자 사용.
+  return store.getState()?.subList.some((sub) => sub[0] === name);
+}
+
+```
