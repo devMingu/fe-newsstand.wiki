@@ -52,7 +52,7 @@ export const subscribeState = new SubscribeState();
 사용자가 구독하는 언론사 정보를 담기위해 get, set 메소드를 만들었다. 이번 미션에서 언론사를 구독하는 상태만 관리한다면 나쁘지는 않을것 같았다.
 그렇지만 다양한 상태들이 관리되고있고 여러개의 store를 만들어서 관리하는것은 일관되지 않을것 같다.
 
-## 누구는 store에 누구는 state... 전혀 관리되고있지 않은 이전의 상태관리.
+## 누구는 store에 누구는 state에... 전혀 관리되고있지 않은 이전의 상태관리.
 ![state와 store](https://github.com/devMingu/fe-newsstand/assets/96288558/50d9d151-ce3d-4c50-b0c8-b1dd9751114f)
 
 ## 하나의 store만 만들어서 전역적으로 상태관리를해보자
